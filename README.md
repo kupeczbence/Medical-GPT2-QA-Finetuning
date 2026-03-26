@@ -1,4 +1,4 @@
-# SympGPT – Fine-Tuned GPT-2 for Medical Symptom Question Answering
+# Fine-Tuned GPT-2 for Medical Symptom Question Answering
 
 This project fine-tunes **GPT-2 (DistilGPT2)** on a medical symptom dataset to generate answers for disease-related questions and performs extensive evaluation and representation analysis between the base and fine-tuned models.
 
