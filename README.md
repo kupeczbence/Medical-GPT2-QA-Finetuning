@@ -9,7 +9,7 @@ The repository includes:
 - layer-wise comparison between base and fine-tuned models
 
 > ⚠️ **Note:** The original training datasets are not included in this repository.  
-> Only an examples Q&A are provided in the code to illustrate the required data format.
+> Only examples (Q&A) are provided in the code to illustrate the required data format.
 ---
 
 # Model Overview
