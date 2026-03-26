@@ -8,7 +8,8 @@ The repository includes:
 - embedding similarity analysis
 - layer-wise comparison between base and fine-tuned models
 
-> ⚠️ **Note:** Datasets are not included in this repository.
+> ⚠️ **Note:** The original training datasets are not included in this repository.  
+> Only an examples Q&A are provided in the code to illustrate the required data format.
 ---
 
 # Model Overview
